@@ -1,0 +1,38 @@
+FlightNumber,Airline,GateNumber,DepartureCity,ArrivalCity,DepartureTime,ArrivalTime
+EK030,Emirates,0,Dubai,Karachi,22:00,22:53
+QR049,Qatar Airways,0,New York,Karachi,12:10,22:15
+ALA044,Air Astana,0,Paris,Karachi,12:20,22:56
+ET045,Ethiopian Airlines,0,Beijing,Karachi,12:01,22:50
+PK020,Pakistan International Airlines,0,Dubai,Karachi,20:00,22:52
+QR048,Qatar Airways,0,Paris,Karachi,23:00,22:43
+EK035,Emirates,0,Beijing,Karachi,06:00,22:54
+PK042,Pakistan International Airlines,0,London,Karachi,10:00,22:59
+QR003,Qatar Airways,0,Paris,Karachi,14:00,22:40
+EK002,Emirates,0,Beijing,Karachi,18:00,22:49
+ALA043,Air Astana,0,London,Karachi,22:00,22:58
+ALA004,Air Astana,0,Paris,Karachi,02:00,13:02
+ET018,Ethiopian Airlines,0,Beijing,Karachi,06:00,13:09
+ET029,Ethiopian Airlines,0,Paris,Karachi,14:00,20:50
+PK031,Pakistan International Airlines,0,Beijing,Karachi,18:00,00:00
+ALA005,Air Astana,0,Beijing,Karachi,06:00,20:40
+ET032,Ethiopian Airlines,0,London,Karachi,22:00,20:36
+PK039,Pakistan International Airlines,0,Paris,Karachi,02:00,20:37
+EK034,Emirates,0,Dubai,Karachi,10:00,16:00
+ALA021,Air Astana,0,Karachi,New York,22:00,08:23
+ALA006,Air Astana,0,Karachi,Beijing,04:00,10:00
+ET037,Ethiopian Airlines,0,Karachi,London,08:00,14:00
+ET036,Ethiopian Airlines,0,Karachi,Paris,12:00,18:00
+PK028,Pakistan International Airlines,0,Karachi,Beijing,16:00,22:00
+ET007,Ethiopian Airlines,0,Karachi,London,20:00,02:00
+QR023,Qatar Airways,0,Karachi,Paris,00:00,06:00
+PK027,Pakistan International Airlines,0,Karachi,Beijing,23:00,10:00
+EK047,Emirates,0,Karachi,London,23:00,14:00
+ALA046,Air Astana,0,Karachi,Paris,23:01,18:00
+QR024,Qatar Airways,0,Karachi,Beijing,22:59,22:00
+EK001,Emirates,0,Karachi,London,22:49,02:00
+ALA038,Air Astana,0,Karachi,Paris,22:55,06:00
+QR040,Qatar Airways,0,Karachi,Beijing,22:50,10:00
+ET015,Ethiopian Airlines,0,Karachi,Dubai,22:45,14:00
+QR041,Qatar Airways,0,Karachi,New York,22:40,16:55
+AH122,AirHilal,0,Karachi,Jeddah,22:42,12:06
+AS111,Air Sial,0,Karachi,Lahore,22:59,23:08
